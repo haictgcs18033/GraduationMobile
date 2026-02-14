@@ -6,3 +6,8 @@
 //
 
 import Foundation
+class UserMarathonViewModel:ObservableObject{
+    @Published var gender  = "男性"
+    @Published var age = ""
+    
+}

@@ -7,3 +7,7 @@
 
 // Configuration settings file format documentation can be found at:
 // https://help.apple.com/xcode/#/dev745c5c974
+OPENAI_API_KEY = AIzaSyDSCoEcG0w3jHZWIyyAEVl_AWu722ETzTA
+//cohere API key
+//plfFoHBE3q0DuxYlQujMYcHIzIxc7gJyO0Wn8boG
+

@@ -9,8 +9,9 @@ import Foundation
 import SwiftUI
 import AVFoundation
 import Combine
+
 class ManagerStore : ObservableObject{
-    @Published var remainingSeconds: Int
+       @Published var remainingSeconds: Int
        @Published var isRunning: Bool = false
 
        private var totalSeconds: Int
